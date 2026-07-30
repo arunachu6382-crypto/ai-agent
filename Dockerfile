@@ -5,10 +5,6 @@ FROM node:20-alpine AS builder
 
 WORKDIR /app
 
-# Build Argument for API Key
-ARG VITE_GEMINI_API_KEY
-ENV VITE_GEMINI_API_KEY=$VITE_GEMINI_API_KEY
-
 COPY package*.json ./
 RUN npm ci
 
